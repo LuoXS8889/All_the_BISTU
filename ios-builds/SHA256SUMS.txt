@@ -1,0 +1,4 @@
+23e43e956a56315e232344454cd2342a217835ee401a3db75f44c98330cc3a70  ./All-the-BISTU-iOS-Simulator.zip
+388823e01d6e3de90235686aa54cb1aa31a895237e5951e759775d502f2693e3  ./All-the-BISTU-iOS-source.zip
+341b769aebe64ce001c60f9e9beaf02cfcd097b1069ddbc49dcc945aa5087c2f  ./All-the-BISTU-iOS-unsigned-xcarchive.zip
+1b59540e030bbb50cffb839bc0b8ec3e9c59b2298f127e57048a637ba70a9803  ./All-the-BISTU-iOS.patch
